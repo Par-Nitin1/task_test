@@ -1,0 +1,88 @@
+.contactInfo {
+  background: #0070f3;
+  color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  height: 100%;
+}
+
+.contactInfo h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.contactInfo p {
+  font-size: 16px;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.infoItems {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.infoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.icon {
+  font-size: 24px;
+  background: rgba(255, 255, 255, 0.2);
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.text h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.text p {
+  margin-bottom: 0;
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+/* Media Queries */
+@media only screen and (max-width: 1600px) {
+  .contactInfo h2 {
+    font-size: 28px;
+  }
+}
+
+@media only screen and (max-width: 1300px) {
+  .contactInfo {
+    padding: 30px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .contactInfo {
+    text-align: center;
+  }
+  .infoItem {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .contactInfo h2 {
+    font-size: 24px;
+  }
+  .text h3 {
+    font-size: 16px;
+  }
+  .text p {
+    font-size: 14px;
+  }
+}
